@@ -41,3 +41,9 @@ INFO    2017-04-09 10:30:16.648 [8875] module=[example] context=[bar] msg=[bar c
 INFO    2017-04-09 10:30:16.648 [8875] module=[example] msg=[program exited] fileline=[main.go:26]
 ```
 # log
+
+## License
+
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+Licensed under the [MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE).
